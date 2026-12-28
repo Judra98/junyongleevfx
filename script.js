@@ -11,6 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const aboutSection = document.querySelector('#about');
     projectsSection.parentNode.insertBefore(originalHero, (aboutSection || projectsSection).nextSibling);
     if (originalMarquee) originalHero.parentNode.insertBefore(originalMarquee, originalHero.nextSibling);
+    originalHero.style.removeProperty('visibility');
+    originalMarquee?.style.removeProperty('visibility');
     const videoStyle = document.createElement('style');
     videoIntro.insertAdjacentHTML('beforeend', '<a class="reel-explore" href="#projects">SCROLL TO EXPLORE<span aria-hidden="true"></span></a>');
     videoStyle.textContent = `
