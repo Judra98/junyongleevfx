@@ -1,0 +1,9 @@
+.language-switch {display:flex;align-items:center;gap:0;flex-shrink:0}
+.site-header nav.language-switch {display:flex;gap:2px!important}
+.site-header > nav:not(.language-switch) {position:absolute;left:calc(50% - 10px);transform:translateX(-50%)}
+.language-switch a {display:inline-flex;align-items:center;gap:5px;padding:5px 7px;border:1px solid transparent;border-radius:3px;color:#ddd;text-decoration:none;font:12px/1.4 Arial,sans-serif}
+.language-switch a[aria-current="page"] {border-color:#777;color:#d4ff36}
+.language-switch a:focus-visible {outline:2px solid #d4ff36}
+.language-switch span {font-size:13px}
+.language-switch img {display:block;border-radius:1px}
+html[lang="en"] .work-grid a .work-thumb::after {content:"View details ↗"}
