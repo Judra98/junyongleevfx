@@ -22,38 +22,34 @@
 </section>
 <link rel="stylesheet" href="recent-work.css">
 <script defer src="recent-work.js"></script>
-<section id="about" class="artist-about content">
-  <h2>ABOUT ME</h2>
-  <div class="artist-story">
-    <div class="about-copy">
-    <div class="artist-chapters">
-      <h3>01 · FX를 시작한 계기</h3>
-      <p>중학생 때 본 《스타크래프트 II: 군단의 심장》 시네마틱의 대규모 전투와 폭발 이펙트는 제게 깊은 인상으로 남았습니다. 이후 시각디자인을 전공하며 모션그래픽과 Blender를 다뤘고, 자연스럽게 어린 시절 동경했던 그 장면을 FX로 직접 구현하고 싶다는 목표가 생겼습니다. 대학 4학년 때 Houdini를 시작해, 졸업 후에도 개인 프로젝트를 이어가며 시뮬레이션과 이펙트를 깊이 탐구하고 있습니다.</p>
+<section id="about" class="artist-about content" aria-labelledby="about-title">
+  <h2 id="about-title">ABOUT ME</h2>
+  <div class="about-profile">
+    <div class="about-intro about-heading">
+      <h3>Junyong Lee</h3>
+      <p class="about-role">FX ARTIST</p>
     </div>
-    <div class="artist-chapters">
-      <h3>02 · 주력 분야</h3>
-      <p>제 주력 분야는 <strong>Houdini를 활용한 RBD와 Pyro 시뮬레이션</strong>입니다. 파괴 장면을 만들 때는 피스들이 어떤 힘으로 연결돼 있는지부터 살펴봅니다. Glue와 Soft Constraint를 조합하고 충격과 변형에 따라 결합 상태를 바꿔, 같은 구조물 안에서도 덩어리째 버티는 부분과 잘게 부서지는 부분의 움직임에 차이를 줍니다.</p>
-      <p>메인 RBD가 큰 덩어리의 무게감을 잡아 주면, 그 움직임을 기준으로 Secondary FX를 쌓습니다. 부서진 면에서 떨어지는 작은 파편은 재질을 드러내고, 잔해 사이에서 피어오르는 먼지는 충격이 퍼진 범위를 보여줍니다. 폭발이 있는 장면에서는 Pyro의 화염과 연기가 파편의 움직임과 어떻게 겹치는지도 살핍니다. 각 레이어가 같은 충격에 반응하는 것처럼 읽힐 때 파괴의 규모와 질감이 더 설득력 있게 느껴집니다.</p>
+    <div class="about-text">
+    <div class="about-intro">
+      <p>시각디자인을 전공한 FX 아티스트입니다. Houdini를 중심으로 구조물 파괴와 폭발 시퀀스를 제작합니다.</p>
     </div>
-    <div class="artist-chapters">
-      <h3>03 · 작업에서 배운 것</h3>
-      <p>첫 개인 프로젝트인 말리부 저택 붕괴 작업은 영화 《아이언맨 3》에서 영감을 받았습니다. 6개월 넘게 작업하면서 SOP Solver에서 충격과 각도를 조건으로 Glue와 Soft Constraint를 전환하고, 그 위에 파편과 폭발, 먼지를 더했습니다. 결과가 의도와 다를 때는 파라미터를 조정하기에 앞서 어떤 Constraint와 레이어가 그 움직임을 만들었는지 짚어보는 습관을 얻었습니다.</p>
-      <p>Mech Dragon Combat FX에서는 여러 시뮬레이션을 하나의 전투 장면에 결합하고 Karma XPU로 렌더했습니다. Magical Fade FX에서는 Particle과 Custom Velocity Field로 마법이 사라지는 움직임을 연출했습니다.</p>
+    <dl class="about-facts">
+      <div><dt>주력 분야</dt><dd>RBD · Pyro · Particle<br>Constraint 기반 파괴 제어 및 Secondary FX</dd></div>
+      <div><dt>사용 툴</dt><dd><strong class="tool-houdini">Houdini</strong> · <strong class="tool-nuke">Nuke</strong> · Karma XPU · Mantra</dd></div>
+      <div>
+        <dt>활동 및 경험</dt>
+        <dd>
+          <ul class="about-experience">
+            <li><time datetime="2024-11">2024.11</time><span>SideFX ‘Houdini Ignite Asia’ 세미나 및 네트워킹 참석</span></li>
+            <li><time datetime="2024-07">2024.07</time><span>(주)웨스트월드 스튜디오 견학 및 모션캡처·VFX 파이프라인 체험</span></li>
+            <li><time datetime="2023">2023</time><span>학과 영상팀장 · 졸업 상영회 총괄</span></li>
+          </ul>
+        </dd>
+      </div>
+    </dl>
     </div>
-    <div class="artist-chapters">
-      <h3>04 · 함께 일하는 방식</h3>
-      <p>대학에서 팀 프로젝트의 팀장, 학과 영상팀장, 졸업 상영회 총괄을 맡으며 서로 다른 의견을 조율하고 일정을 맞추는 경험을 쌓았습니다. 스튜디오에서도 피드백에 담긴 연출 의도를 정확히 이해하고, 동료들과 함께 <strong>관객의 기억에 오래 남는 장면을 만드는 FX Artist</strong>로 성장하고 싶습니다.</p>
-    </div>
-    </div>
-    <div class="about-media">
-    <figure>
-      <a class="cinematic-still" href="https://youtu.be/qStRYrJUMrI?t=19" aria-label="스타크래프트 II 시네마틱을 YouTube에서 19초부터 보기">
-        <img src="about-cinematic.png" alt="스타크래프트 II 시네마틱 전투 장면" onerror="this.parentElement.hidden=true">
-      </a>
-      <figcaption><a href="https://youtu.be/qStRYrJUMrI?t=19">영상과 FX에 관심을 갖게 된 게임 시네마틱 ↗</a></figcaption>
-    </figure>
-    <figure><img src="Starkhouse.png" alt="영화 아이언맨 3의 말리부 저택 장면" loading="lazy"><figcaption>《아이언맨 3》 영화 스틸 · 말리부 저택 붕괴 작업에 영감을 준 장면</figcaption></figure>
-    <figure class="exhibition-still"><a href="project.html?id=exhibition-2023"><img src="Previous_project_paper/exhibition main title/20261228_210946.png" alt="주황색과 검은색 타이포그래피로 구성한 YOUR TEXTURE 타이틀 컷" loading="lazy"></a><figcaption><a href="project.html?id=exhibition-2023">YOUR TEXTURE · 졸업전시 메인 타이틀 영상 ↗</a></figcaption></figure>
+    <div class="experience-gallery">
+      <figure><div class="experience-photo"><img src="experience/mocap.jpg" alt="웨스트월드 모션캡처 현장" loading="lazy"></div><figcaption>웨스트월드 모션캡처 현장</figcaption></figure>
     </div>
   </div>
 </section></main>
