@@ -73,8 +73,7 @@
 .experience-gallery {grid-column:auto;grid-template-columns:minmax(0,1fr);gap:18px}
 .experience-gallery img {height:auto;aspect-ratio:auto;object-fit:contain}
 .experience-photo {overflow:hidden}
-.tool-houdini {color:#ff4713}
-.tool-nuke {color:#ffb000}
+.tool-houdini, .tool-nuke {color:inherit}
 .experience-gallery figcaption {font-size:15px}
 @media(min-width:801px) {
   .experience-gallery {align-self:stretch;contain:size;min-height:0;grid-template-rows:minmax(0,1fr)}
