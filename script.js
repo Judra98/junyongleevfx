@@ -9,9 +9,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const videoStyle = document.createElement('style');
     videoIntro.insertAdjacentHTML('beforeend', '<a class="reel-explore" href="#projects">SCROLL TO EXPLORE<span aria-hidden="true"></span></a>');
     videoStyle.textContent = `
-      .video-intro {display:flex;flex-direction:column;align-items:center;background:#000;padding:88px 0 0}
+      .video-intro {display:flex;flex-direction:column;align-items:center;background:#000;padding:176px 0 0}
       .video-intro {row-gap:12px}
-      .video-intro-frame {width:min(100%,calc((100vh - 176px) * 1.77778));aspect-ratio:16/9}
+      .video-intro-frame {width:min(66.67%,calc(max(220px,100vh - 264px) * 1.77778));aspect-ratio:16/9}
       .video-intro iframe {display:block;width:100%;height:100%;border:0}
       .reel-explore {height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#ddd;text-decoration:none;font:12px/1.3 'DM Mono',monospace;letter-spacing:.06em}
       .reel-explore span {width:9px;height:9px;border:solid #d4ff36;border-width:0 2px 2px 0;transform:rotate(45deg)}
@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .reel-explore span {animation:reel-arrow-bob 2s ease-in-out infinite}
       }
       #projects {scroll-margin-top:88px}
-      @media(max-width:720px){.video-intro{padding:88px 12px 0}.video-intro-frame{width:100%}.reel-explore{height:64px}}
+      @media(max-width:720px){.video-intro{padding:164px 12px 0}.video-intro-frame{width:100%}.reel-explore{height:64px}}
     `;
     document.head.appendChild(videoStyle);
   }
