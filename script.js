@@ -11,7 +11,8 @@ document.addEventListener('DOMContentLoaded', () => {
     videoStyle.textContent = `
       .video-intro {display:flex;flex-direction:column;align-items:center;background:#000;padding:176px 0 0}
       .video-intro {row-gap:12px}
-      .video-intro-frame {width:min(66.67%,calc(max(220px,100vh - 264px) * 1.77778));aspect-ratio:16/9}
+      .video-intro-frame {width:min(66.67%,calc(max(220px,100vh - 264px) * 1.77778));aspect-ratio:16/9;position:relative;background:#000}
+      .video-intro-frame::after {content:"";position:absolute;inset:auto 0 0;height:2px;background:#000;pointer-events:none}
       .video-intro iframe {display:block;width:100%;height:100%;border:0}
       .reel-explore {height:76px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#ddd;text-decoration:none;font:12px/1.3 'DM Mono',monospace;letter-spacing:.06em}
       .reel-explore span {width:9px;height:9px;border:solid #d4ff36;border-width:0 2px 2px 0;transform:rotate(45deg)}
